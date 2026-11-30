@@ -1,0 +1,21 @@
+[project]
+name = "daily-ai-newsletter"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Nitish Kundumani Saravanan", email = "nitish.saravanan@datafactz.ai" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "feedparser>=6.0.14",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+daily-ai-newsletter = "daily_ai_newsletter:main"
+
+[build-system]
+requires = ["uv_build>=0.13.6,<0.14.0"]
+build-backend = "uv_build"

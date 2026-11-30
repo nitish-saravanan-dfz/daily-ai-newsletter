@@ -1,0 +1,17 @@
+
+{
+  "feeds": [
+    {
+      "name": "TechCrunch AI",
+      "url": "https://techcrunch.com/category/artificial-intelligence/feed/"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com/news/rss.xml"
+    },
+    {
+      "name": "Google AI",
+      "url": "https://blog.google/technology/ai/rss/"
+    }
+  ]
+}
